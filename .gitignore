@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+.env.*
+venv/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs and temporary
+logs/
+*.log
+tmp/
+temp/
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+
+# Misc
+*.sqlite3
+__MACOSX/
+
+# EntityPulse specific
+Models/
+.paddlex/
+.paddleocr/
+
+# Conda environments
+entitypulse/
+conda-meta/
+
+# Large model files
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# MongoDB local files
+data/db/
+
+# Build/cache
+.cache/
+
+cookies.txt
